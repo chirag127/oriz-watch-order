@@ -1,0 +1,21 @@
+---
+import '~/styles/global.css';
+import Base from '@chirag127/oriz-shell/BaseLayout.astro';
+import Footer from '@chirag127/oriz-shell/Footer.astro';
+import Header from '@chirag127/oriz-shell/Header.astro';
+
+interface Props { title?: string; description?: string }
+const { title = 'Watch', description = 'ORIZ watch hub: video and live viewing guides.' } = Astro.props;
+const nav = [
+  { label: 'Watch', href: '/watch/' },
+  { label: 'Watch orders', href: '/watch/order/' },
+  { label: 'All tools', href: '/tools/' },
+];
+---
+
+<Base title={title} description={description} siteName="ORIZ Watch" siteUrl="https://oriz.in" jsonLd={[]}>
+  <Header slot="header" name="ORIZ Watch" homeHref="/watch/" section="Watch" nav={nav} />
+  <slot />
+  <Footer slot="footer" name="ORIZ Watch" blurb="Video and live viewing guides." sectionTitle="Watch" links={nav} toolsTitle="Guides" tools={[]} more={[]} credit="Coming soon." />
+</Base>
+

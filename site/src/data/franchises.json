@@ -1,0 +1,534 @@
+[
+  {
+    "slug": "mcu",
+    "name": "Marvel Cinematic Universe",
+    "kind": "film",
+    "source": "https://www.marvel.com/articles/movies/mcu-timeline-order-disney-plus",
+    "release": [
+      "Iron Man (2008)",
+      "The Incredible Hulk (2008)",
+      "Iron Man 2 (2010)",
+      "Thor (2011)",
+      "Captain America: The First Avenger (2011)",
+      "The Avengers (2012)",
+      "Iron Man 3 (2013)",
+      "Thor: The Dark World (2013)",
+      "Captain America: The Winter Soldier (2014)",
+      "Guardians of the Galaxy (2014)",
+      "Avengers: Age of Ultron (2015)",
+      "Ant-Man (2015)",
+      "Captain America: Civil War (2016)",
+      "Doctor Strange (2016)",
+      "Guardians of the Galaxy Vol. 2 (2017)",
+      "Spider-Man: Homecoming (2017)",
+      "Thor: Ragnarok (2017)",
+      "Black Panther (2018)",
+      "Avengers: Infinity War (2018)",
+      "Ant-Man and the Wasp (2018)",
+      "Captain Marvel (2019)",
+      "Avengers: Endgame (2019)",
+      "Spider-Man: Far From Home (2019)"
+    ],
+    "chrono": [
+      "Captain America: The First Avenger (2011)",
+      "Captain Marvel (2019)",
+      "Iron Man (2008)",
+      "Iron Man 2 (2010)",
+      "The Incredible Hulk (2008)",
+      "Thor (2011)",
+      "The Avengers (2012)",
+      "Iron Man 3 (2013)",
+      "Thor: The Dark World (2013)",
+      "Captain America: The Winter Soldier (2014)",
+      "Guardians of the Galaxy (2014)",
+      "Guardians of the Galaxy Vol. 2 (2017)",
+      "Avengers: Age of Ultron (2015)",
+      "Ant-Man (2015)",
+      "Captain America: Civil War (2016)",
+      "Spider-Man: Homecoming (2017)",
+      "Black Panther (2018)",
+      "Doctor Strange (2016)",
+      "Thor: Ragnarok (2017)",
+      "Ant-Man and the Wasp (2018)",
+      "Avengers: Infinity War (2018)",
+      "Avengers: Endgame (2019)",
+      "Spider-Man: Far From Home (2019)"
+    ],
+    "fan": null,
+    "note": "Infinity Saga shown. Later phases follow release order."
+  },
+  {
+    "slug": "star-wars",
+    "name": "Star Wars",
+    "kind": "film",
+    "source": "https://www.starwars.com/news/star-wars-movies-and-series-guide",
+    "release": [
+      "A New Hope (1977)",
+      "The Empire Strikes Back (1980)",
+      "Return of the Jedi (1983)",
+      "The Phantom Menace (1999)",
+      "Attack of the Clones (2002)",
+      "Revenge of the Sith (2005)",
+      "The Force Awakens (2015)",
+      "Rogue One (2016)",
+      "The Last Jedi (2017)",
+      "Solo (2018)",
+      "The Rise of Skywalker (2019)"
+    ],
+    "chrono": [
+      "The Phantom Menace (1999)",
+      "Attack of the Clones (2002)",
+      "Revenge of the Sith (2005)",
+      "Solo (2018)",
+      "Rogue One (2016)",
+      "A New Hope (1977)",
+      "The Empire Strikes Back (1980)",
+      "Return of the Jedi (1983)",
+      "The Force Awakens (2015)",
+      "The Last Jedi (2017)",
+      "The Rise of Skywalker (2019)"
+    ],
+    "fan": [
+      "A New Hope (1977)",
+      "The Empire Strikes Back (1980)",
+      "The Phantom Menace (1999)",
+      "Attack of the Clones (2002)",
+      "Revenge of the Sith (2005)",
+      "Return of the Jedi (1983)",
+      "The Force Awakens (2015)",
+      "The Last Jedi (2017)",
+      "The Rise of Skywalker (2019)"
+    ],
+    "note": "Fan order is the popular Machete order with sequels added."
+  },
+  {
+    "slug": "wizarding-world",
+    "name": "Harry Potter and Wizarding World",
+    "kind": "film",
+    "source": "https://www.thepopverse.com/movies-harry-potter-movie-movies-watch-in-order-how-to-where-wizarding-world-fantastic-beasts-chronological-release",
+    "release": [
+      "Philosopher's Stone (2001)",
+      "Chamber of Secrets (2002)",
+      "Prisoner of Azkaban (2004)",
+      "Goblet of Fire (2005)",
+      "Order of the Phoenix (2007)",
+      "Half-Blood Prince (2009)",
+      "Deathly Hallows Part 1 (2010)",
+      "Deathly Hallows Part 2 (2011)",
+      "Fantastic Beasts and Where to Find Them (2016)",
+      "The Crimes of Grindelwald (2018)",
+      "The Secrets of Dumbledore (2022)"
+    ],
+    "chrono": [
+      "Fantastic Beasts and Where to Find Them (2016)",
+      "The Crimes of Grindelwald (2018)",
+      "The Secrets of Dumbledore (2022)",
+      "Philosopher's Stone (2001)",
+      "Chamber of Secrets (2002)",
+      "Prisoner of Azkaban (2004)",
+      "Goblet of Fire (2005)",
+      "Order of the Phoenix (2007)",
+      "Half-Blood Prince (2009)",
+      "Deathly Hallows Part 1 (2010)",
+      "Deathly Hallows Part 2 (2011)"
+    ],
+    "fan": null
+  },
+  {
+    "slug": "x-men",
+    "name": "X-Men",
+    "kind": "film",
+    "source": "https://www.digitalspy.com/movies/a844881/x-men-chronological-order-timeline/",
+    "release": [
+      "X-Men (2000)",
+      "X2 (2003)",
+      "X-Men: The Last Stand (2006)",
+      "X-Men Origins: Wolverine (2009)",
+      "X-Men: First Class (2011)",
+      "The Wolverine (2013)",
+      "X-Men: Days of Future Past (2014)",
+      "Deadpool (2016)",
+      "X-Men: Apocalypse (2016)",
+      "Logan (2017)",
+      "Deadpool 2 (2018)",
+      "Dark Phoenix (2019)"
+    ],
+    "chrono": [
+      "X-Men: First Class (2011)",
+      "X-Men Origins: Wolverine (2009)",
+      "X-Men (2000)",
+      "X2 (2003)",
+      "X-Men: The Last Stand (2006)",
+      "The Wolverine (2013)",
+      "X-Men: Days of Future Past (2014)",
+      "X-Men: Apocalypse (2016)",
+      "Deadpool (2016)",
+      "Deadpool 2 (2018)",
+      "Dark Phoenix (2019)",
+      "Logan (2017)"
+    ],
+    "fan": null,
+    "note": "Days of Future Past changes the timeline, so the story order is approximate."
+  },
+  {
+    "slug": "fast-furious",
+    "name": "Fast and Furious",
+    "kind": "film",
+    "source": "https://www.ign.com/articles/fast-and-furious-movies-in-order",
+    "release": [
+      "The Fast and the Furious (2001)",
+      "2 Fast 2 Furious (2003)",
+      "Tokyo Drift (2006)",
+      "Fast & Furious (2009)",
+      "Fast Five (2011)",
+      "Fast & Furious 6 (2013)",
+      "Furious 7 (2015)",
+      "The Fate of the Furious (2017)",
+      "Hobbs & Shaw (2019)",
+      "F9 (2021)",
+      "Fast X (2023)"
+    ],
+    "chrono": [
+      "The Fast and the Furious (2001)",
+      "2 Fast 2 Furious (2003)",
+      "Fast & Furious (2009)",
+      "Fast Five (2011)",
+      "Fast & Furious 6 (2013)",
+      "Tokyo Drift (2006)",
+      "Furious 7 (2015)",
+      "The Fate of the Furious (2017)",
+      "Hobbs & Shaw (2019)",
+      "F9 (2021)",
+      "Fast X (2023)"
+    ],
+    "fan": null
+  },
+  {
+    "slug": "mission-impossible",
+    "name": "Mission: Impossible",
+    "kind": "film",
+    "source": "https://deadline.com/gallery/mission-impossible-movies-order-tom-cruise/",
+    "release": [
+      "Mission: Impossible (1996)",
+      "Mission: Impossible 2 (2000)",
+      "Mission: Impossible III (2006)",
+      "Ghost Protocol (2011)",
+      "Rogue Nation (2015)",
+      "Fallout (2018)",
+      "Dead Reckoning (2023)",
+      "The Final Reckoning (2025)"
+    ],
+    "chrono": null,
+    "fan": null,
+    "note": "Story order equals release order."
+  },
+  {
+    "slug": "jurassic",
+    "name": "Jurassic Park and World",
+    "kind": "film",
+    "source": "https://people.com/how-to-watch-jurassic-park-movies-in-order-11918064",
+    "release": [
+      "Jurassic Park (1993)",
+      "The Lost World: Jurassic Park (1997)",
+      "Jurassic Park III (2001)",
+      "Jurassic World (2015)",
+      "Jurassic World: Fallen Kingdom (2018)",
+      "Jurassic World Dominion (2022)",
+      "Jurassic World Rebirth (2025)"
+    ],
+    "chrono": null,
+    "fan": null,
+    "note": "Story order equals release order."
+  },
+  {
+    "slug": "middle-earth",
+    "name": "The Lord of the Rings and The Hobbit",
+    "kind": "film",
+    "source": "https://www.gamesradar.com/how-to-watch-lord-of-the-rings-in-order-movies-shows/",
+    "release": [
+      "The Fellowship of the Ring (2001)",
+      "The Two Towers (2002)",
+      "The Return of the King (2003)",
+      "An Unexpected Journey (2012)",
+      "The Desolation of Smaug (2013)",
+      "The Battle of the Five Armies (2014)"
+    ],
+    "chrono": [
+      "An Unexpected Journey (2012)",
+      "The Desolation of Smaug (2013)",
+      "The Battle of the Five Armies (2014)",
+      "The Fellowship of the Ring (2001)",
+      "The Two Towers (2002)",
+      "The Return of the King (2003)"
+    ],
+    "fan": null
+  },
+  {
+    "slug": "dceu",
+    "name": "DC Extended Universe",
+    "kind": "film",
+    "source": "https://www.ign.com/articles/how-to-watch-the-dceu-movies-in-chronological-order",
+    "release": [
+      "Man of Steel (2013)",
+      "Batman v Superman (2016)",
+      "Suicide Squad (2016)",
+      "Wonder Woman (2017)",
+      "Justice League (2017)",
+      "Aquaman (2018)",
+      "Shazam! (2019)",
+      "Birds of Prey (2020)",
+      "Wonder Woman 1984 (2020)",
+      "The Suicide Squad (2021)",
+      "Black Adam (2022)",
+      "Shazam! Fury of the Gods (2023)",
+      "The Flash (2023)",
+      "Blue Beetle (2023)",
+      "Aquaman and the Lost Kingdom (2023)"
+    ],
+    "chrono": [
+      "Wonder Woman (2017)",
+      "Wonder Woman 1984 (2020)",
+      "Man of Steel (2013)",
+      "Batman v Superman (2016)",
+      "Suicide Squad (2016)",
+      "Justice League (2017)",
+      "Aquaman (2018)",
+      "Shazam! (2019)",
+      "Birds of Prey (2020)",
+      "The Suicide Squad (2021)",
+      "Black Adam (2022)",
+      "Shazam! Fury of the Gods (2023)",
+      "The Flash (2023)",
+      "Blue Beetle (2023)",
+      "Aquaman and the Lost Kingdom (2023)"
+    ],
+    "fan": null,
+    "note": "Story order is approximate."
+  },
+  {
+    "slug": "star-trek",
+    "name": "Star Trek films",
+    "kind": "film",
+    "source": "https://people.com/how-to-watch-star-trek-movies-in-order-8777798",
+    "release": [
+      "The Motion Picture (1979)",
+      "The Wrath of Khan (1982)",
+      "The Search for Spock (1984)",
+      "The Voyage Home (1986)",
+      "The Final Frontier (1989)",
+      "The Undiscovered Country (1991)",
+      "Generations (1994)",
+      "First Contact (1996)",
+      "Insurrection (1998)",
+      "Nemesis (2002)",
+      "Star Trek (2009)",
+      "Into Darkness (2013)",
+      "Beyond (2016)"
+    ],
+    "chrono": null,
+    "fan": null,
+    "note": "The 2009 to 2016 films are a separate Kelvin timeline. No single story order."
+  },
+  {
+    "slug": "naruto",
+    "name": "Naruto",
+    "kind": "anime",
+    "source": "https://www.thepopverse.com/naruto-anime-movies-episodes-watch-order-shippuden-boruto",
+    "release": [
+      "Naruto (2002)",
+      "Naruto: Shippuden (2007)",
+      "The Last: Naruto the Movie (2014)",
+      "Boruto: Naruto Next Generations (2017)"
+    ],
+    "chrono": null,
+    "fan": null,
+    "note": "The Last fits near the end of Shippuden. Other films are side stories."
+  },
+  {
+    "slug": "one-piece",
+    "name": "One Piece",
+    "kind": "anime",
+    "source": "https://en.onepiece-official.com/",
+    "release": [
+      "One Piece TV series (1999)",
+      "One Piece Film: Strong World (2009)",
+      "One Piece Film: Z (2012)",
+      "One Piece Film: Gold (2016)",
+      "One Piece: Stampede (2019)",
+      "One Piece Film: Red (2022)"
+    ],
+    "chrono": null,
+    "fan": null,
+    "note": "Films are optional side stories. Watch the TV series from episode 1."
+  },
+  {
+    "slug": "dragon-ball",
+    "name": "Dragon Ball",
+    "kind": "anime",
+    "source": "https://en.dragon-ball-official.com/",
+    "release": [
+      "Dragon Ball (1986)",
+      "Dragon Ball Z (1989)",
+      "Dragon Ball GT (1996)",
+      "Dragon Ball Super (2015)",
+      "Dragon Ball Super: Broly (2018)",
+      "Dragon Ball Super: Super Hero (2022)",
+      "Dragon Ball DAIMA (2024)"
+    ],
+    "chrono": null,
+    "fan": [
+      "Dragon Ball (1986)",
+      "Dragon Ball Z (1989)",
+      "Dragon Ball Super (2015)",
+      "Dragon Ball Super: Broly (2018)",
+      "Dragon Ball Super: Super Hero (2022)",
+      "Dragon Ball DAIMA (2024)"
+    ],
+    "note": "GT is a separate continuation. Dragon Ball Z Kai can replace Z."
+  },
+  {
+    "slug": "attack-on-titan",
+    "name": "Attack on Titan",
+    "kind": "anime",
+    "source": "https://attackontitan.com/",
+    "release": [
+      "Season 1 (2013)",
+      "Season 2 (2017)",
+      "Season 3 Part 1 (2018)",
+      "Season 3 Part 2 (2019)",
+      "The Final Season Part 1 (2020)",
+      "The Final Season Part 2 (2022)",
+      "The Final Chapters (2023)"
+    ],
+    "chrono": null,
+    "fan": null,
+    "note": "OVAs are optional."
+  },
+  {
+    "slug": "demon-slayer",
+    "name": "Demon Slayer",
+    "kind": "anime",
+    "source": "https://demonslayer-anime.com/",
+    "release": [
+      "Tanjiro Kamado, Unwavering Resolve Arc (2019)",
+      "Mugen Train (2020)",
+      "Entertainment District Arc (2021)",
+      "Swordsmith Village Arc (2023)",
+      "Hashira Training Arc (2024)",
+      "Infinity Castle (2025)"
+    ],
+    "chrono": null,
+    "fan": null,
+    "note": "Choose the Mugen Train film or TV arc, not both."
+  },
+  {
+    "slug": "monogatari",
+    "name": "Monogatari",
+    "kind": "anime",
+    "source": "https://www.monogatari-series.com/",
+    "release": [
+      "Bakemonogatari (2009)",
+      "Nisemonogatari (2012)",
+      "Nekomonogatari Black (2012)",
+      "Monogatari Second Season (2013)",
+      "Hanamonogatari (2014)",
+      "Tsukimonogatari (2014)",
+      "Owarimonogatari (2015)",
+      "Kizumonogatari trilogy (2016)",
+      "Koyomimonogatari (2016)",
+      "Owarimonogatari II (2017)",
+      "Zoku Owarimonogatari (2018)"
+    ],
+    "chrono": null,
+    "fan": [
+      "Bakemonogatari (2009)",
+      "Kizumonogatari trilogy (2016)",
+      "Nisemonogatari (2012)",
+      "Nekomonogatari Black (2012)",
+      "Monogatari Second Season (2013)",
+      "Hanamonogatari (2014)",
+      "Tsukimonogatari (2014)",
+      "Owarimonogatari (2015)",
+      "Koyomimonogatari (2016)",
+      "Owarimonogatari II (2017)",
+      "Zoku Owarimonogatari (2018)"
+    ],
+    "note": "Fan order follows novel publication order."
+  },
+  {
+    "slug": "fate",
+    "name": "Fate",
+    "kind": "anime",
+    "source": "https://www.fate-sn.com/",
+    "release": [
+      "Fate/Zero (2011)",
+      "Fate/stay night: Unlimited Blade Works (2014)",
+      "Heaven's Feel I (2017)",
+      "Heaven's Feel II (2019)",
+      "Heaven's Feel III (2020)"
+    ],
+    "chrono": null,
+    "fan": [
+      "Fate/stay night: Unlimited Blade Works (2014)",
+      "Heaven's Feel I (2017)",
+      "Heaven's Feel II (2019)",
+      "Heaven's Feel III (2020)",
+      "Fate/Zero (2011)"
+    ],
+    "note": "No required order. Fate/Grand Order is a separate branch."
+  },
+  {
+    "slug": "gundam",
+    "name": "Gundam Universal Century",
+    "kind": "anime",
+    "source": "https://en.gundam.info/",
+    "release": [
+      "Mobile Suit Gundam (1979)",
+      "Zeta Gundam (1985)",
+      "Gundam ZZ (1986)",
+      "Char's Counterattack (1988)",
+      "Gundam Unicorn (2010)",
+      "Hathaway (2021)"
+    ],
+    "chrono": null,
+    "fan": null,
+    "note": "G Gundam, Wing, SEED, 00 and Witch from Mercury are separate continuities."
+  },
+  {
+    "slug": "monsterverse",
+    "name": "Godzilla MonsterVerse",
+    "kind": "film",
+    "source": "https://www.legendary.com/",
+    "release": [
+      "Godzilla (2014)",
+      "Kong: Skull Island (2017)",
+      "Godzilla: King of the Monsters (2019)",
+      "Godzilla vs. Kong (2021)",
+      "Godzilla x Kong: The New Empire (2024)"
+    ],
+    "chrono": [
+      "Kong: Skull Island (2017)",
+      "Godzilla (2014)",
+      "Godzilla: King of the Monsters (2019)",
+      "Godzilla vs. Kong (2021)",
+      "Godzilla x Kong: The New Empire (2024)"
+    ],
+    "fan": null
+  },
+  {
+    "slug": "pirates",
+    "name": "Pirates of the Caribbean",
+    "kind": "film",
+    "source": "https://www.disneyplus.com/",
+    "release": [
+      "The Curse of the Black Pearl (2003)",
+      "Dead Man's Chest (2006)",
+      "At World's End (2007)",
+      "On Stranger Tides (2011)",
+      "Dead Men Tell No Tales (2017)"
+    ],
+    "chrono": null,
+    "fan": null,
+    "note": "Story order equals release order."
+  }
+]

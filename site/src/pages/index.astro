@@ -1,0 +1,21 @@
+---
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import Watchlist from '~/components/Watchlist.tsx';
+import data from '~/data/franchises.json';
+---
+
+<BaseLayout title="Watch orders" description="Release, story and fan watch orders for 20 big franchises, with legal links.">
+  <main class="mx-auto w-full max-w-4xl px-4 py-8">
+    <h1 class="text-3xl font-bold tracking-tight">Watch orders</h1>
+    <p class="mt-2 text-lg">Release, story and fan orders for 20 franchises. Progress stays in your browser. Use the official app or site. Do not use unofficial streams.</p>
+    <h2 class="mt-8 text-2xl font-semibold">Continue watching</h2>
+    <Watchlist client:load all={data.map((f) => ({ slug: f.slug, name: f.name, release: f.release }))} />
+    <h2 class="mt-8 text-2xl font-semibold">Franchises</h2>
+    <ul class="mt-4 grid gap-3 sm:grid-cols-2">
+      {data.map((f) => (
+        <li class="rounded-lg border p-4"><a class="text-lg font-medium underline" href={`/watch/order/${f.slug}/`}>{f.name}</a>
+          <p class="text-sm text-muted-foreground">{f.kind === 'anime' ? 'Anime' : 'Films'}, {f.release.length} entries</p></li>
+      ))}
+    </ul>
+  </main>
+</BaseLayout>
