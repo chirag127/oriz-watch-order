@@ -1,7 +1,8 @@
 ---
-import BaseLayout from '~/layouts/BaseLayout.astro';
 import OrderList from '~/components/OrderList.tsx';
 import data from '~/data/franchises.json';
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import { franchiseHref, ROOT } from '~/lib/paths';
 
 export function getStaticPaths() {
   return data.map((f) => ({ params: { slug: f.slug }, props: { f } }));
@@ -10,14 +11,16 @@ const { f } = Astro.props as { f: (typeof data)[number] };
 const orders: Record<string, string[]> = { Release: f.release };
 if (f.chrono) orders['Story (chronological)'] = f.chrono;
 if (f.fan) orders['Fan order'] = f.fan;
+const breadcrumbs = [
+  { label: 'Watch', href: '/watch/' },
+  { label: 'Watch orders', href: ROOT },
+  { label: f.name, href: franchiseHref(f.slug) },
+];
 ---
 
-<BaseLayout title={`${f.name} watch order`} description={`How to watch ${f.name} in order, with legal links.`}>
-  <main class="mx-auto w-full max-w-3xl px-4 py-8">
-    <a class="underline" href="/watch/order/">All watch orders</a>
-    <h1 class="mt-2 text-3xl font-bold tracking-tight">{f.name} watch order</h1>
-    {f.note && <p class="mt-2">{f.note}</p>}
-    <p class="mt-2 text-sm">Source: <a class="underline" rel="noopener" href={f.source}>{new URL(f.source).hostname}</a></p>
-    <div class="mt-6"><OrderList client:load slug={f.slug} name={f.name} orders={orders} /></div>
-  </main>
+<BaseLayout title={`${f.name} watch order`} description={`How to watch ${f.name} in order, with legal links.`} slug={f.slug} breadcrumbs={breadcrumbs}>
+  <h1 class="text-3xl font-bold tracking-tight">{f.name} watch order</h1>
+  {f.note && <p class="mt-2">{f.note}</p>}
+  <p class="mt-2 text-sm">Source: <a class="underline" rel="noopener" href={f.source}>{new URL(f.source).hostname}</a></p>
+  <div class="mt-6"><OrderList client:load slug={f.slug} name={f.name} orders={orders} /></div>
 </BaseLayout>

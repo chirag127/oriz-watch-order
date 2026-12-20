@@ -41,19 +41,23 @@ export default function OrderList({ slug, name, orders }: Props) {
   const inList = s.list.includes(slug);
   return (
     <div>
-      <div className="flex flex-wrap gap-2" role="tablist">
-        {tabs.map(t => (
-          <button
-            key={t}
-            role="tab"
-            aria-selected={t === tab}
-            onClick={() => setTab(t)}
-            className={`rounded-md border px-3 py-1 ${t === tab ? 'bg-primary text-primary-foreground' : ''}`}
-          >
-            {t}
-          </button>
-        ))}
+      <div className="flex flex-wrap gap-2">
+        <div className="flex flex-wrap gap-2" role="tablist" aria-label="Watch order">
+          {tabs.map(t => (
+            <button
+              key={t}
+              type="button"
+              role="tab"
+              aria-selected={t === tab}
+              onClick={() => setTab(t)}
+              className={`rounded-md border px-3 py-1 ${t === tab ? 'bg-primary text-primary-foreground' : ''}`}
+            >
+              {t}
+            </button>
+          ))}
+        </div>
         <button
+          type="button"
           className="rounded-md border px-3 py-1"
           onClick={() =>
             upd(x => {

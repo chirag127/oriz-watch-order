@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 
 type F = { slug: string; name: string; release: string[] };
-export default function Watchlist({ all }: { all: F[] }) {
+export default function Watchlist({ all, base }: { all: F[]; base: string }) {
   const [s, setS] = useState<{ seen: Record<string, boolean>; list: string[] } | null>(null);
   useEffect(() => {
     try {
@@ -17,7 +17,7 @@ export default function Watchlist({ all }: { all: F[] }) {
         const next = f.release.find(t => !s?.seen?.[`${f.slug}|${t}`]);
         return (
           <li key={f.slug}>
-            <a className="underline" href={`/watch/order/${f.slug}/`}>
+            <a className="underline" href={`${base}${f.slug}/`}>
               {f.name}
             </a>
             : {next ? `continue with ${next}` : 'done'}

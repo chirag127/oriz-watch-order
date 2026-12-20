@@ -3,6 +3,9 @@ import react from '@astrojs/react';
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'astro/config';
 
+// Served at https://oriz.in/watch/order/ from the root of out/. The kit BaseLayout reads this for canonical URLs.
+process.env.ORIZ_PATH_PREFIX ||= 'watch/order';
+
 export default defineConfig({
   site: 'https://oriz.in',
   srcDir: './src',

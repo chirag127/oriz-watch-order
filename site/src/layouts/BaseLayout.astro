@@ -1,21 +1,53 @@
 ---
+// Kit page frame for every page: kit header, a sidebar with every franchise (Films and Anime), kit footer.
 import '~/styles/global.css';
-import Base from '@chirag127/oriz-shell/BaseLayout.astro';
-import Footer from '@chirag127/oriz-shell/Footer.astro';
-import Header from '@chirag127/oriz-shell/Header.astro';
+import PageFrame from '@chirag127/oriz-shell/PageFrame.astro';
+import data from '~/data/franchises.json';
+import { franchiseHref, ROOT } from '~/lib/paths';
 
-interface Props { title?: string; description?: string }
-const { title = 'Watch', description = 'ORIZ watch hub: video and live viewing guides.' } = Astro.props;
+interface Props {
+  title: string;
+  description: string;
+  /** Slug of the current franchise page; empty on the home page. */
+  slug?: string;
+  breadcrumbs?: { label: string; href: string }[];
+}
+const { title, description, slug = '', breadcrumbs } = Astro.props;
+const currentPath = slug ? franchiseHref(slug) : ROOT;
+
 const nav = [
   { label: 'Watch', href: '/watch/' },
-  { label: 'Watch orders', href: '/watch/order/' },
-  { label: 'All tools', href: '/tools/' },
+  { label: 'Watch orders', href: ROOT },
 ];
+const tools = [{ label: 'All tools', href: '/tools/' }];
+const link = (f: (typeof data)[number]) => ({ label: f.name, href: franchiseHref(f.slug) });
+const sidebar = {
+  label: 'Watch orders',
+  currentPath,
+  items: [{ label: 'All watch orders', href: ROOT }],
+  groups: [
+    { label: 'Films', items: data.filter((f) => f.kind !== 'anime').map(link) },
+    { label: 'Anime', items: data.filter((f) => f.kind === 'anime').map(link) },
+  ],
+};
 ---
 
-<Base title={title} description={description} siteName="ORIZ Watch" siteUrl="https://oriz.in" jsonLd={[]}>
-  <Header slot="header" name="ORIZ Watch" homeHref="/watch/" section="Watch" nav={nav} />
+<PageFrame
+  title={title}
+  description={description}
+  siteName="Oriz Watch"
+  siteUrl="https://oriz.in"
+  breadcrumbs={breadcrumbs}
+  header={{ name: 'Oriz Watch', homeHref: '/watch/', section: 'Watch', nav, tools, currentPath }}
+  sidebar={sidebar}
+  footer={{
+    name: 'Oriz Watch',
+    blurb: 'Legal watch orders for 20 franchises, with a watchlist and progress in your browser.',
+    sectionTitle: 'Watch',
+    links: nav,
+    toolsTitle: 'Oriz',
+    tools,
+  }}
+>
   <slot />
-  <Footer slot="footer" name="ORIZ Watch" blurb="Video and live viewing guides." sectionTitle="Watch" links={nav} toolsTitle="Guides" tools={[]} more={[]} credit="Coming soon." />
-</Base>
-
+</PageFrame>
