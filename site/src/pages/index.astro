@@ -19,8 +19,8 @@ const anime = data.filter((f) => f.kind === 'anime').map(card);
 
 <BaseLayout title="Watch orders" description="Release, story and fan watch orders for 20 big franchises, with legal links.">
   <h1 class="text-3xl font-bold tracking-tight">Watch orders</h1>
-  <p class="mt-2 text-lg">Release, story and fan orders for 20 franchises. Progress stays in your browser. Use the official app or site. Do not use unofficial streams.</p>
-  <h2 class="mt-8 text-2xl font-semibold">Continue watching</h2>
+  <p class="oriz-reading mt-2">Release, story and fan orders for 20 franchises. Progress stays in your browser. Use the official app or site. Do not use unofficial streams.</p>
+  <h2 class="mt-8 mb-3 text-2xl font-semibold">Continue watching</h2>
   <Watchlist client:load base={ROOT} all={data.map((f) => ({ slug: f.slug, name: f.name, release: f.release }))} />
   <h2 class="mt-8 mb-4 text-2xl font-semibold">Films</h2>
   <CardGrid items={films} cols={2} label="Film franchises" />

@@ -20,7 +20,7 @@ const breadcrumbs = [
 
 <BaseLayout title={`${f.name} watch order`} description={`How to watch ${f.name} in order, with legal links.`} slug={f.slug} breadcrumbs={breadcrumbs}>
   <h1 class="text-3xl font-bold tracking-tight">{f.name} watch order</h1>
-  {f.note && <p class="mt-2">{f.note}</p>}
+  {f.note && <p class="oriz-reading mt-2">{f.note}</p>}
   <p class="mt-2 text-sm">Source: <a class="underline" rel="noopener" href={f.source}>{new URL(f.source).hostname}</a></p>
   <div class="mt-6"><OrderList client:load slug={f.slug} name={f.name} orders={orders} /></div>
 </BaseLayout>

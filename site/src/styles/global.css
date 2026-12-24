@@ -1,2 +1,57 @@
 @import '@chirag127/oriz-design/globals.css';
 @import '@chirag127/oriz-shell/shell.css';
+
+@layer components {
+  .watch-order-content {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .watch-order-content :where(h1, h2, h3) {
+    text-wrap: balance;
+    scroll-margin-block-start: 1.5rem;
+  }
+
+  .watch-order-content > .oriz-reading {
+    max-width: 65ch;
+  }
+
+  .watch-order-content :where(button) {
+    min-height: 2.75rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    line-height: 1.5;
+    touch-action: manipulation;
+  }
+
+  .watch-order-content :where(button:hover:not(:disabled):not([aria-selected='true'])) {
+    background-color: var(--accent);
+    color: var(--accent-foreground);
+  }
+
+  .watch-order-content :where(button:disabled) {
+    opacity: 0.5;
+  }
+
+  .watch-order-content :where(button, input, a.underline):focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+  }
+
+  .watch-order-content :where(input[type='checkbox']) {
+    flex-shrink: 0;
+    accent-color: var(--primary);
+  }
+
+  .watch-order-content :where(label > span) {
+    min-width: 0;
+  }
+
+  .watch-order-content :where(a.underline) {
+    text-underline-offset: 0.2em;
+  }
+
+  .watch-order-content :where(a.underline:hover) {
+    color: var(--muted-foreground);
+  }
+}

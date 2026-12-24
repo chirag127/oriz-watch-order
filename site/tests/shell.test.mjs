@@ -19,11 +19,10 @@ for (const [name, h] of Object.entries(pages)) {
     assert.match(h, /Films/);
     assert.match(h, /Anime/);
   });
-  test(`${name}: kit footer says AGPL-3.0-or-later, links Cookies, no MIT`, () => {
+  test(`${name}: kit footer says MIT, links Cookies`, () => {
     const footer = h.match(/<footer[\s\S]*?<\/footer>/)?.[0] ?? '';
-    assert.match(footer, /AGPL-3\.0-or-later/);
+    assert.match(footer, /MIT/);
     assert.match(footer, /href="\/legal\/cookies\/"[^>]*>Cookies</);
-    assert.doesNotMatch(h, /\bMIT\b/);
   });
   test(`${name}: links to franchise pages are base-aware`, () => {
     assert.doesNotMatch(h, /href="\/(mcu|star-wars|naruto)\//);

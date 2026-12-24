@@ -2,7 +2,7 @@
 okf_version: "0.3"
 title: "oriz-watch-order knowledge"
 description: "Repository scope, commands, and navigation for oriz-watch-order within the ORIZ site family."
-license: AGPL-3.0-or-later
+license: MIT
 ---
 
 # oriz-watch-order knowledge
