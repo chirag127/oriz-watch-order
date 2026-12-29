@@ -1,9 +1,21 @@
 ---
 // Kit page frame for every page: kit header, a sidebar with every franchise (Films and Anime), kit footer.
 import '~/styles/global.css';
-import PageFrame from '@chirag127/oriz-shell/PageFrame.astro';
+import PageFrame from '@chirag127/oriz-astro/PageFrame.astro';
 import data from '~/data/franchises.json';
 import { franchiseHref, ROOT } from '~/lib/paths';
+
+const footerPolicy = {
+  home: { label: 'Oriz home', href: 'https://oriz.in/' },
+  legal: [
+    { label: 'Privacy policy', href: '/legal/privacy/' },
+    { label: 'Terms of use', href: '/legal/terms/' },
+    { label: 'Cookies', href: '/legal/cookies/' },
+  ],
+  license: 'MIT',
+  sourceHref: 'https://github.com/chirag127/oriz-watch-order',
+  copyright: 'Open source under ',
+};
 
 interface Props {
   title: string;
@@ -38,9 +50,10 @@ const sidebar = {
   siteName="Oriz Watch"
   siteUrl="https://oriz.in"
   breadcrumbs={breadcrumbs}
-  header={{ name: 'Oriz Watch', homeHref: '/watch/', section: 'Watch', nav, tools, currentPath }}
+  header={{ name: 'Oriz', homeHref: '/watch/', section: 'Watch', nav, tools, currentPath }}
   sidebar={sidebar}
   footer={{
+    ...footerPolicy,
     name: 'Oriz Watch',
     blurb: 'Legal watch orders for 20 franchises, with a watchlist and progress in your browser.',
     sectionTitle: 'Watch',
