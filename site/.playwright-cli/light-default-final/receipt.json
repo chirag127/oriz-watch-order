@@ -1,0 +1,96 @@
+{
+  "root": "C:\\ws\\repos\\own\\public\\oriz-site\\subs\\oriz-watch\\subs\\oriz-watch-order\\site\\out",
+  "files": 30,
+  "pages": 21,
+  "treeSha256": "53f61447670c930f7a49dc66b677db973c8eabdf29c4d8bdec8438952d45fd83",
+  "results": [
+    {
+      "choice": null,
+      "initial": {
+        "dark": false,
+        "writes": 0
+      },
+      "osChangeReload": "pass"
+    },
+    {
+      "choice": "invalid",
+      "initial": {
+        "dark": false,
+        "writes": 0
+      },
+      "osChangeReload": "pass"
+    },
+    {
+      "choice": "blocked",
+      "initial": {
+        "dark": false,
+        "writes": 0
+      },
+      "osChangeReload": "pass"
+    },
+    {
+      "choice": "light",
+      "initial": {
+        "dark": false,
+        "writes": 0
+      },
+      "osChangeReload": "pass"
+    },
+    {
+      "choice": "dark",
+      "initial": {
+        "dark": true,
+        "writes": 0
+      },
+      "osChangeReload": "pass"
+    },
+    {
+      "choice": "system",
+      "initial": {
+        "dark": true,
+        "writes": 0
+      },
+      "osChangeReload": "pass"
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "layout": {
+        "overflow": false,
+        "header": true,
+        "cards": 20,
+        "body": "rgb(247, 245, 240)"
+      }
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "layout": {
+        "overflow": false,
+        "header": true,
+        "cards": 20,
+        "body": "rgb(17, 24, 32)"
+      }
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "layout": {
+        "overflow": false,
+        "header": true,
+        "cards": 20,
+        "body": "rgb(247, 245, 240)"
+      }
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "layout": {
+        "overflow": false,
+        "header": true,
+        "cards": 20,
+        "body": "rgb(17, 24, 32)"
+      }
+    }
+  ]
+}
